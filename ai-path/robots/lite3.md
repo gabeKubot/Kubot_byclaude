@@ -1,5 +1,5 @@
 ---
-description: AI Level 2 · vision and chat · Ages 9–13 · Certification: AI Vision Specialist
+description: "AI Level 2 · vision and chat · Ages 9–13 · Certification: AI Vision Specialist"
 ---
 
 # Lite3

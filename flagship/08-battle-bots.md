@@ -1,5 +1,5 @@
 ---
-description: Month 8 · August · Battle Bots
+description: "Month 8 · August · Battle Bots"
 ---
 
 # 8 · Battle Bots

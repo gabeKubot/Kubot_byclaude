@@ -1,5 +1,5 @@
 ---
-description: Month 12 · December · Dino World
+description: "Month 12 · December · Dino World"
 ---
 
 # 12 · Dino World

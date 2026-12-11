@@ -1,5 +1,5 @@
 ---
-description: Month 6 · June · Cube Kingdom
+description: "Month 6 · June · Cube Kingdom"
 ---
 
 # 6 · Cube Kingdom

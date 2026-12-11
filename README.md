@@ -1,5 +1,5 @@
 ---
-description: Flagship curriculum and AI Robotics path for KUBOT, Aventura Mall. Version 0.9, internal draft, December 2026.
+description: "Flagship curriculum and AI Robotics path for KUBOT, Aventura Mall. Version 0.9, internal draft, December 2026."
 ---
 
 # KUBOT Curricula 2027

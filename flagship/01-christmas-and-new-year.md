@@ -1,5 +1,5 @@
 ---
-description: Month 1 · January · Christmas and New Year
+description: "Month 1 · January · Christmas and New Year"
 ---
 
 # 1 · Christmas and New Year

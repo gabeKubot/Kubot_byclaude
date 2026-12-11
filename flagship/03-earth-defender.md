@@ -1,5 +1,5 @@
 ---
-description: Month 3 · March · Earth Defender
+description: "Month 3 · March · Earth Defender"
 ---
 
 # 3 · Earth Defender

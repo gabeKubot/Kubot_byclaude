@@ -1,5 +1,5 @@
 ---
-description: Month 10 · October · Space Exploration
+description: "Month 10 · October · Space Exploration"
 ---
 
 # 10 · Space Exploration

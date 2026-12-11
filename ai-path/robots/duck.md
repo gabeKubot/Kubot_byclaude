@@ -1,5 +1,5 @@
 ---
-description: Advanced · maker · Ages 12–15 · Certification: Robot Maker
+description: "Advanced · maker · Ages 12–15 · Certification: Robot Maker"
 ---
 
 # Duck

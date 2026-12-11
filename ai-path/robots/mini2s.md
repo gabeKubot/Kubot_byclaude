@@ -1,5 +1,5 @@
 ---
-description: AI Level 3 · Python · Ages 12–15 · Certification: Python Developer
+description: "AI Level 3 · Python · Ages 12–15 · Certification: Python Developer"
 ---
 
 # Mini2S

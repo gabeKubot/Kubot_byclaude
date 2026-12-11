@@ -1,5 +1,5 @@
 ---
-description: Month 7 · July · Military and Defense
+description: "Month 7 · July · Military and Defense"
 ---
 
 # 7 · Military and Defense

@@ -1,5 +1,5 @@
 ---
-description: Elective · Ages 9–13 · Certification: Control Systems Pilot
+description: "Elective · Ages 9–13 · Certification: Control Systems Pilot"
 ---
 
 # Hover

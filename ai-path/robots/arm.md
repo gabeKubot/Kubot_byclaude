@@ -1,5 +1,5 @@
 ---
-description: Elective · Ages 9–13 · Certification: Automation Technician
+description: "Elective · Ages 9–13 · Certification: Automation Technician"
 ---
 
 # Arm

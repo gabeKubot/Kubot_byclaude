@@ -1,5 +1,5 @@
 ---
-description: AI Level 1 · start here · Ages 7–11 · Certification: Robotics Operator
+description: "AI Level 1 · start here · Ages 7–11 · Certification: Robotics Operator"
 ---
 
 # Puppy

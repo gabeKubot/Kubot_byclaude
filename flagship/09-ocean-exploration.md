@@ -1,5 +1,5 @@
 ---
-description: Month 9 · September · Ocean Exploration
+description: "Month 9 · September · Ocean Exploration"
 ---
 
 # 9 · Ocean Exploration

@@ -1,5 +1,5 @@
 ---
-description: Level 3 branch · balance · Ages 10–14 · Certification: Mobile Robotics Pilot
+description: "Level 3 branch · balance · Ages 10–14 · Certification: Mobile Robotics Pilot"
 ---
 
 # Rider2
