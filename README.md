@@ -6,7 +6,7 @@ description: "Flagship curriculum and AI Robotics path for KUBOT, Aventura Mall.
 
 KUBOT runs two programs. A year-round **build membership** (the Flagship curriculum) and a set of **AI robot courses** that families add one robot at a time (the AI Robotics path). Both are taught at KUBOT, and both lead to something a child can show.
 
-| | Flagship curriculum | AI Robotics path |
+| Program | Flagship curriculum | AI Robotics path |
 |---|---|---|
 | What it is | Monthly build membership | Add-on robot courses |
 | Ages | 7–12 in two tracks (to decide) | 7–18, by robot |

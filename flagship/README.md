@@ -12,7 +12,7 @@
 
 ## The year at a glance
 
-| Month | | Builds | Table challenge |
+| Theme | Month | Builds | Table challenge |
 |---|---|---|---|
 | [1 · Christmas and New Year](01-christmas-and-new-year.md) | January | KU-02 robot, Snowmobile, Train, Snowman | Snow Village Winter Rally |
 | [2 · City](02-city.md) | February | Fire truck, Personal car, Monorail, School bus | KUBOT City |
