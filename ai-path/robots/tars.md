@@ -45,3 +45,7 @@ Booked once the online lessons are done.
 * Chats while you drive it
 
 **Next:** Lite3
+
+## Official resources
+
+* [Luwu XGO Wiki: TARS](https://wiki.xgorobot.com/kb/pet-tars): setup, daily use, development and FAQ (in Chinese).

@@ -44,3 +44,7 @@ Booked once the online lessons are done.
 * Kids program the robot in Python; the computer-vision fundamentals are in store, the rest online
 
 **Next:** Duck, Core S1
+
+## Official resources
+
+* [Luwu XGO Wiki: Mini2S](https://wiki.xgorobot.com/xgo/kb/zh-mini2s): setup, daily use, development and FAQ (in Chinese).

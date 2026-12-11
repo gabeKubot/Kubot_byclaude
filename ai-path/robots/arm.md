@@ -46,3 +46,7 @@ Booked once the online lessons are done.
 * Learns moves when you guide it by hand
 
 **Next:** Lite3
+
+## Official resources
+
+* [Luwu XGO Wiki: Arm](https://wiki.xgorobot.com/kb/pet-arm): setup, daily use, development and FAQ (in Chinese).

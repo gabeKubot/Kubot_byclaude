@@ -45,3 +45,7 @@ Judged equally on creativity, technical work, usefulness and presentation. Booke
 * AI agent lessons: the robot acts on what it is asked
 
 **Next:** Mini2S, Rider2
+
+## Official resources
+
+* [Luwu XGO Wiki: Lite3](https://wiki.xgorobot.com/xgo/kb/zh-lite3): setup, daily use, development and FAQ (in Chinese).

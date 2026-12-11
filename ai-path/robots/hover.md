@@ -44,3 +44,7 @@ Booked once the online lessons are done.
 * Drives by voice
 
 **Next:** Lite3
+
+## Official resources
+
+* [Luwu XGO Wiki: Hover](https://wiki.xgorobot.com/kb/pet-hover): setup, daily use, development and FAQ (in Chinese).

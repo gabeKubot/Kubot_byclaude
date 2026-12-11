@@ -14,6 +14,7 @@
 * XGO Learn course materials: 3D Design and Robot Practice; Block Programming and LLM Applications (CM5); Python Robot Programming; P1 and L1 Regular foundations; Rescue Heroes P1 and Disaster Rescue L1 competition courses (learn.xgorobot.com)
 * Rescue Hero and Disaster Rescue competition rules (Oct 2026)
 * Luwu product sheets and media kit; Luwu education site photos (used with distributor authorization)
+* [Luwu XGO Wiki](https://wiki.xgorobot.com/): official product manuals and development docs for the XGO and RIG series
 
 ## Standards and frameworks
 

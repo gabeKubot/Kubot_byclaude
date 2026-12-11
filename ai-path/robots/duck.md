@@ -45,3 +45,7 @@ Booked once the online lessons are done.
 * Camera, speakers and a distance sensor
 
 **Next:** Core S1
+
+## Official resources
+
+* [Luwu XGO Wiki: Duck](https://wiki.xgorobot.com/xgo/kb/xgo-duck): setup, daily use, development and FAQ (in Chinese).

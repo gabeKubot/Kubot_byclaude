@@ -43,3 +43,7 @@ Scored on planning, controlled stops and teamwork, not on speed. Booked once the
 * Shows feelings on an animated face and does tricks on request
 
 **Next:** Arm, Hover, TARS
+
+## Official resources
+
+* [Luwu XGO Wiki: Puppy](https://wiki.xgorobot.com/kb/pet-puppy): setup, daily use, development and FAQ (in Chinese).

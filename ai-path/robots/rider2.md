@@ -46,3 +46,7 @@ Booked once the online lessons are done.
 * 35 animated facial expressions
 
 **Next:** Core R1
+
+## Official resources
+
+* [Luwu XGO Wiki: Rider2](https://wiki.xgorobot.com/xgo/kb/zh-rider2): setup, daily use, development and FAQ (in Chinese).
