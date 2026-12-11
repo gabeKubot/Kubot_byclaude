@@ -39,6 +39,7 @@
   * [Core M1](ai-path/robots/m1.md)
   * [Rescue P1](ai-path/robots/p1.md)
   * [Rescue 2 · L1](ai-path/robots/l1.md)
+* [Vibe Lab lesson track](ai-path/vibe-lab.md)
 * [How the program runs](ai-path/how-it-runs.md)
 
 ## Certifications and standards

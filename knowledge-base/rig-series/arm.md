@@ -21,7 +21,7 @@ description: "Open-source desktop robotic arm"
 
 ## AI features (as documented)
 
-The official index does not list AI features. KUBOT’s AI claims for Arm come from the Luwu product sheet.
+Cloud LLM voice through a MEMS microphone, a head camera and a top touch pad (Vibe Lab hardware panel and Luwu product sheet; the official manual index does not list them).
 
 ## Go to the source
 

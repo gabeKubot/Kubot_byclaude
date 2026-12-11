@@ -38,6 +38,16 @@ Once a week, 60 min each · the robot goes home on day one.
 
 Booked once the online lessons are done.
 
+
+## Vibe Lab lessons · extra online practice
+
+Describe it, pose it in 3D, prompt an AI, run it on the robot, then test and fix. Starter project: **Quadruped Stage Groove Opener** in [Luwu Vibe Lab](https://wiki.xgorobot.com/vibe-lab/en/) (XGO-mini2S). See [the Vibe Lab track](../vibe-lab.md).
+
+1. **Remix a starter.** Run the Stage Groove Opener and rewrite its routine by prompt.
+2. **Read the AI’s Python.** Have the AI write a behavior, then read its Python line by line and rewrite one function yourself: prompting versus programming.
+
+**Hardware you can use:** 5 MP camera, Digital mic, A/B/C/D buttons, 2.0" IPS LCD, 2 W speaker, 12-DOF legs and 3-DOF arm with gripper, IMU self-balance.
+
 ## AI features: Build your own
 
 * No chat agent listed

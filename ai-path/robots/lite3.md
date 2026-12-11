@@ -38,6 +38,16 @@ Once a week, 60 min each · the robot goes home on day one.
 
 Judged equally on creativity, technical work, usefulness and presentation. Booked once the online lessons are done.
 
+
+## Vibe Lab lessons · extra online practice
+
+Describe it, pose it in 3D, prompt an AI, run it on the robot, then test and fix. Starter project: **Desk Status & Mood Nameplate** in [Luwu Vibe Lab](https://wiki.xgorobot.com/vibe-lab/en/) (XGO-lite3). See [the Vibe Lab track](../vibe-lab.md).
+
+1. **Remix a starter.** Run the Desk Status & Mood Nameplate starter and add your own statuses on the buttons.
+2. **Prompt an AI behavior.** Combine a pose from the 3D sandbox with the camera and the screen in one prompt, then compare the result with your block program from class.
+
+**Hardware you can use:** 5 MP camera, Digital mic, A/B/C/D buttons, 2.0" IPS LCD, 2 W speaker, Quiet quadruped with gripper arm, IMU self-balance.
+
 ## AI features: Built-in agent
 
 * Talks back and follows voice commands

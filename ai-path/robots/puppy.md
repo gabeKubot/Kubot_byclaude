@@ -36,6 +36,16 @@ Once a week, 60 min each · the robot goes home on day one.
 
 Scored on planning, controlled stops and teamwork, not on speed. Booked once the online lessons are done.
 
+
+## Vibe Lab lessons · extra online practice
+
+Describe it, pose it in 3D, prompt an AI, run it on the robot, then test and fix. Starter project: **Puppy Quiz Adventure Host** in [Luwu Vibe Lab](https://wiki.xgorobot.com/vibe-lab/en/) (RIG-Puppy). See [the Vibe Lab track](../vibe-lab.md).
+
+1. **Remix a starter.** Run Puppy Quiz Adventure Host, then change its questions and its winning title by editing the prompt.
+2. **My own voice game.** Write a prompt for a short A/B voice game with poses from the 3D sandbox, test it at home and fix what breaks.
+
+**Hardware you can use:** MEMS mic with LLM voice dialogue, GC0308 camera, 1.09" round LCD, 2 W speaker, 5-DOF legs and waist, Ambient light port.
+
 ## AI features: Built-in agent
 
 * Chats by voice as an AI desk pet

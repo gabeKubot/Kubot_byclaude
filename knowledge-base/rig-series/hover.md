@@ -21,7 +21,7 @@ description: "Self-balancing desktop robot"
 
 ## AI features (as documented)
 
-The official index describes interaction but does not list vision, voice or LLM features. Check before teaching them.
+LLM voice dialogue through a MEMS microphone, a GC0308 camera, and a round face screen for moods (Vibe Lab hardware panel; the official manual index does not list them).
 
 ## Go to the source
 
